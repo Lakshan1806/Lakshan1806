@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-labelledby="title">
+  <title id="title">Geometric B monogram</title>
+  <g id="b-logo" shape-rendering="geometricPrecision">
+    <defs>
+      <linearGradient id="b-color" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#8df5ff"/>
+        <stop offset=".44" stop-color="#51b7ff"/>
+        <stop offset=".78" stop-color="#8272ff"/>
+        <stop offset="1" stop-color="#c594ff"/>
+      </linearGradient>
+      <mask id="b-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="192" height="192">
+        <rect width="192" height="192" fill="white"/>
+        <path d="M40 91H58L66 99H130L141 94L153 103H65L57 96H40Z" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#b-cut)">
+      <path d="M32 27H121L158 58V76L141 94L169 116V143L137 171H32V27ZM58 51V82H113L132 66L114 51H58ZM58 106V147H128L144 133V125L121 106H58Z"
+            fill="url(#b-color)" fill-rule="evenodd"/>
+      <path d="M32 27H121L158 58H144L116 35H40V163L32 171Z" fill="#defbff" opacity=".62"/>
+      <path d="M32 171L40 163H134L169 133V143L137 171ZM58 82H113L132 66V75L119 89H51Z" fill="#312d75" opacity=".48"/>
+      <path d="M58 106H121L144 125V133L120 114H58ZM58 51H114L132 66L113 58H58Z" fill="#15183a" opacity=".32"/>
+    </g>
+    <path d="M19 43H25V49H19ZM19 55H25V61H19ZM19 67H25V73H19Z" fill="#63ceff"/>
+    <path d="M174 117H180V123H174ZM174 129H180V135H174ZM174 141H180V147H174Z" fill="#ad8aff"/>
+    <path d="M20 31H24V35H20ZM20 79H24V83H20Z" fill="#63ceff" opacity=".4"/>
+    <path d="M175 106H179V110H175ZM175 153H179V157H175Z" fill="#ad8aff" opacity=".4"/>
+  </g>
+</svg>

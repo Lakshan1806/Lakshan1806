@@ -1,50 +1,22 @@
-![Profile views](https://komarev.com/ghpvc/?username=Lakshan1806&label=Profile%20views&color=0e75b6&style=flat)
+# Bavalakshan Uthayakumar
 
-<div align="center">
-<h1 align="center">Hi there 👋, I'm Bavalakshan</h1>
-<h3 align="center">Third-year IT undergraduate, University of Moratuwa</h3>
-</div>
+<picture>
+  <source media="(max-width: 650px)" srcset="assets/fastfetch-profile-mobile.svg">
+  <img src="assets/fastfetch-profile.svg" alt="Fastfetch profile for Lakshan on GitHub, an IT undergraduate and software developer at the University of Moratuwa." width="768">
+</picture>
 
----
+I build end-to-end web apps, from interfaces to APIs, and explore mobile development with React Native and Flutter. I’m open to software engineering internships.
 
-## 🧭 About Me
+[Email](mailto:lakshanuthayan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bavalakshanuthayakumar) · [Public repositories](https://github.com/Lakshan1806?tab=repositories)
 
-* I build end‑to‑end web apps with a clean UI, and solid APIs.
-* Exploring mobile app development with **React Native** (and some **Flutter** exposure).
+<details>
+<summary>Profile details</summary>
 
-> 📫 **Reach me:** [Email](mailto:lakshanuthayan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bavalakshanuthayakumar)
+- **Interests** — Software engineering, DevOps, cloud computing, and cybersecurity
+- **Languages in my repos** — TypeScript, JavaScript, Java, Python, C++, and Dart
+- **Frameworks and technologies in my repos** — React, Vite, Tailwind CSS, Node.js, Express, Spring Boot, FastAPI, React Native, Flutter, MongoDB, MySQL, and Docker
+- **Environment** — Fedora Linux, Windows, and macOS
+- **Editors and tools** — VS Code, IntelliJ IDEA, Git, Postman, Figma, and Arduino
+- **Recent project** — [Ensemble Learning Dashboard](https://github.com/Lakshan1806/ensemble-learning-dashboard), a web app for comparing household electricity forecasts
 
----
-
-## 🧰 Tech Toolbox
-
-### Languages
-[![](https://skillicons.dev/icons?i=ts,js,java,python,c,cpp)](https://skillicons.dev)
-
-### Frontend
-[![](https://skillicons.dev/icons?i=react,vite,tailwind,html,css)](https://skillicons.dev)
-
-### Backend & APIs
-[![](https://skillicons.dev/icons?i=nodejs,express,spring,fastapi)](https://skillicons.dev)
-
-### Databases & Services
-[![](https://skillicons.dev/icons?i=mongodb,mysql,supabase)](https://skillicons.dev)
-
-### Tools
-[![](https://skillicons.dev/icons?i=vscode,idea,git,postman,docker,figma,arduino)](https://skillicons.dev)
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lakshan1806&show_icons=true" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lakshan1806" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshan1806&layout=compact" height="150"/>
-</div>
-
----
-
-## 🤝 Open to
-
-* Software Engineer Intern roles
+</details>

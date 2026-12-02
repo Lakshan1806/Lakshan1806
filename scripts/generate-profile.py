@@ -62,12 +62,11 @@ def render(count, logo, *, mobile):
         ("Education", "University of Moratuwa"),
         ("Role", "IT Undergraduate / Software Developer"),
         ("Interests", "Software Engineering, DevOps, Cloud Computing and Cybersecurity"),
-        ("Languages", "TypeScript, JavaScript, Java, Python, C++, Dart"),
+        ("Languages", "Java, JavaScript, TypeScript, Python, C++, Dart"),
         ("Frameworks", "React, Vite, Tailwind CSS, Node.js, Express, Spring Boot, FastAPI, "
                        "React Native, Flutter, MongoDB, MySQL, Docker"),
         ("Environment", "Fedora Linux / Windows / macOS"),
         ("Editor", "VS Code / IntelliJ IDEA"),
-        ("Current Project", "Ensemble Learning Dashboard"),
         ("Repositories", f"{count} public"),
     )
 
